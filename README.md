@@ -1,11 +1,11 @@
-# Python Notes – Getting Started
+# Python Notes: Getting Started
 
 The first entry of my Python learning journal, written on the day I started learning Python.
 
 ## What I learned
 
-- **Variables** – storing and naming data
-- **Functions** – grouping code into reusable blocks
+- **Variables** - storing and naming data
+- **Functions** - grouping code into reusable blocks
 
 Functions save me from writing the same code over and over and make programs much easier to manage.
 
